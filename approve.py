@@ -1,7 +1,7 @@
 """확인받은 게시물에 발행 시각을 정한다. 이미 잡힌 날은 건너뛰고 다음 빈 날에 넣는다.
 
   python approve.py <id> [<id> ...]         하루 per_day개씩, 내일부터
-  python approve.py --today <id> [...]      오늘 지금부터 (한 시간에 하나씩 올라간다)
+  python approve.py --today <id> [...]      오늘 지금부터 (min_gap_hours 간격으로 올라간다)
 하루 개수와 시각은 queue.json의 per_day, times에서 바꾼다.
 """
 import json, sys

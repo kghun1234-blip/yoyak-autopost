@@ -109,6 +109,12 @@ def main():
         now = datetime.now(KST)
         due = [p for p in left if p.get("approved") and when(p) <= now]
         post = min(due, key=when, default=None)
+        last = max((datetime.strptime(d["at"], "%Y-%m-%d %H:%M").replace(tzinfo=KST) for d in done.values()), default=None)
+        # 예약이 몇 분 일찍 돌아도 건너뛰지 않게 10분 여유를 둔다
+        gap = timedelta(hours=queue.get("min_gap_hours", 0)) - timedelta(minutes=10)
+        if post and last and now - last < gap:
+            print("앞 게시물과 간격을 두려고 기다려요:", post["title"])
+            return
     if not post:
         print("올릴 게시물이 없어요")
         return
