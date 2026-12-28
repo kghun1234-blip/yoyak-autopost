@@ -1,2 +1,10 @@
-# yoyak-autopost
-유튜브 요약 카드 인스타그램 자동 업로드
+# 유튜브 요약 카드 자동 업로드
+
+매일 7시부터 22시까지 한 시간마다 `queue.json`을 보고, 발행 시각이 지난 게시물을 하나씩 인스타그램 공식 API로 올린다.
+
+- `queue.json`: `account`는 인스타 아이디, `posts`는 게시물 목록. `approved`가 `true`이고 `publish_at`(한국 시간, `YYYY-MM-DD HH:MM`)이 지난 것만 올라간다
+- `media/<id>/`: 카드(JPEG, 이름 순서대로)와 본문 `caption.txt`
+- `published.json`: 올린 기록. 같은 본문이 계정에 이미 있으면 다시 올리지 않고 기록만 한다
+- 검사: `python3 publish.py --check`
+- Actions 비밀값: `IG_TOKEN`
+- 저장소가 공개 상태여야 인스타그램이 이미지를 가져갈 수 있다
