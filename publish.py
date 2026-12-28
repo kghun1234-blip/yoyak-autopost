@@ -115,7 +115,9 @@ def main():
     if not account:
         sys.exit("queue.json의 account에 인스타 아이디를 적어 주세요")
     if not os.environ.get("IG_TOKEN"):
-        sys.exit("IG_TOKEN 비밀값이 없어요")
+        # 계정 연결 전에는 매시간 실패 알림이 가지 않게 조용히 넘어간다
+        print("::warning::IG_TOKEN 비밀값이 없어 올리지 않았어요:", post["title"])
+        return
     # 토큰 하나에 여러 계정이 연결될 수 있어 아이디로 찾는다
     linked = call("GET", "me/assigned_instagram_accounts", fields="id,username")["data"]
     uid = next((a["id"] for a in linked if a["username"] == account), None)

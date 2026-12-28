@@ -1,23 +1,27 @@
 {
   "account": "yoyak.haedum",
+  "per_day": 1,
+  "times": [
+    "19:00"
+  ],
   "posts": [
     {
       "id": "2026-12-28-cash-checklist",
       "title": "캐나다 정부가 국민에게 현금을 챙겨두라고 한 이유",
-      "publish_at": "",
-      "approved": false
+      "publish_at": "2026-12-28 13:19",
+      "approved": true
     },
     {
       "id": "2026-12-28-singularity",
       "title": "챗GPT 만든 사람도 2029년은 모르겠다는 이유",
-      "publish_at": "",
-      "approved": false
+      "publish_at": "2026-12-28 13:19",
+      "approved": true
     },
     {
       "id": "2026-12-28-nordic-winter",
       "title": "북유럽 사람들이 유독 한국 겨울만 못 버티는 이유",
-      "publish_at": "",
-      "approved": false
+      "publish_at": "2026-12-28 13:19",
+      "approved": true
     }
   ]
 }

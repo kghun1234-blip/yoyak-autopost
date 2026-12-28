@@ -8,3 +8,6 @@
 - 검사: `python3 publish.py --check`
 - Actions 비밀값: `IG_TOKEN`
 - 저장소가 공개 상태여야 인스타그램이 이미지를 가져갈 수 있다
+
+## 확인받은 게시물 예약하기
+KKH님이 한 번에 확인한 게시물을 `python3 approve.py <id> ...`로 예약하면 다음 빈 날부터 하루 `per_day`개씩 `times` 시각에 올라간다. 예약은 매시 17분에 돌아서 실제 게시는 조금 늦다. 오늘 바로 올릴 것은 `--today`를 붙인다.
