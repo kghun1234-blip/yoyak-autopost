@@ -136,7 +136,9 @@ def main():
         return
     # 손으로 올렸거나 기록에 실패한 게시물은 다시 올리지 않는다
     recent = call("GET", f"{uid}/media", fields="id,caption", limit=25)["data"]
-    mid = next((m["id"] for m in recent if (m.get("caption") or "").strip() == caption(post)), None)
+    # 휴대폰에서 붙여넣으면 줄바꿈이나 공백이 달라질 수 있어 공백은 빼고 비교한다
+    plain = lambda t: "".join((t or "").split())
+    mid = next((m["id"] for m in recent if plain(m.get("caption")) == plain(caption(post))), None)
     if mid:
         print("이미 올라가 있어 기록만 해요:", post["title"])
     else:
