@@ -21,8 +21,8 @@
     {
       "id": "2026-12-28-nordic-winter",
       "title": "북유럽 사람들이 유독 한국 겨울만 못 버티는 이유",
-      "publish_at": "2027-01-01 19:00",
-      "approved": true
+      "publish_at": "",
+      "approved": false
     },
     {
       "id": "2026-12-29-japan-2027",
@@ -33,38 +33,38 @@
     {
       "id": "2026-12-29-jumping-spider",
       "title": "남을 속이고 길도 외우는 1cm 거미의 놀라운 지능",
-      "publish_at": "2027-01-02 19:00",
-      "approved": true
+      "publish_at": "",
+      "approved": false
     },
     {
       "id": "2026-12-29-hangul-spacing",
       "title": "한중일 중에 왜 우리만 띄어쓰기를 할까",
-      "publish_at": "2027-01-03 19:00",
+      "publish_at": "2027-01-01 19:00",
       "approved": true
     },
     {
       "id": "2026-12-29-peru-fujimori",
       "title": "지구 반대편 페루에서 일본계 부녀가 대통령 된 사연",
-      "publish_at": "2027-01-04 19:00",
+      "publish_at": "2027-01-02 19:00",
       "approved": true
     },
     {
       "id": "2026-12-29-korea-gdp",
       "title": "한국은 진짜 잘사는 나라일까 유럽이랑 숫자로 비교해보니",
-      "publish_at": "2027-01-05 19:00",
+      "publish_at": "2027-01-03 19:00",
       "approved": true
     },
     {
       "id": "2026-12-29-sleep-brain",
       "title": "잠 줄여서 공부하면 오히려 손해인 진짜 이유",
-      "publish_at": "2027-01-06 19:00",
+      "publish_at": "2027-01-04 19:00",
       "approved": true
     },
     {
       "id": "2026-12-29-french-pride",
       "title": "프랑스인은 왜 중세부터 오만하다는 소리를 들었을까",
-      "publish_at": "2027-01-07 19:00",
-      "approved": true
+      "publish_at": "",
+      "approved": false
     }
   ]
 }
