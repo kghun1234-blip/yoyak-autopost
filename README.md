@@ -4,7 +4,8 @@
 
 - `queue.json`: `account`는 인스타 아이디, `posts`는 게시물 목록. `approved`가 `true`이고 `publish_at`(한국 시간, `YYYY-MM-DD HH:MM`)이 지난 것만 올라간다
 - `media/<id>/`: 카드(JPEG, 이름 순서대로)와 본문 `caption.txt`
-- `published.json`: 올린 기록. 같은 본문이 계정에 이미 있으면 다시 올리지 않고 기록만 한다
+- 릴스: `media/<id>/reel.mp4`를 넣으면 카드 대신 릴스로 올린다. 1080x1920 MP4(H.264, moov 앞, 편집 목록 없음), 썸네일 위치는 `queue.json`의 `thumb_ms`
+- `published.json`: 올린 기록. 본문 앞 40자가 같은 게시물이 계정에 이미 있으면 다시 올리지 않고 기록만 한다
 - 검사: `python3 publish.py --check`
 - Actions 비밀값: `IG_TOKEN`
 - 저장소가 공개 상태여야 인스타그램이 이미지를 가져갈 수 있다
